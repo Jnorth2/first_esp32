@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "8d195d9b-4be4-4441-8180-c6c0b7ea1f8b")
 	(paper "A4")
 	(lib_symbols)
@@ -15,7 +15,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 2f8ff39a-6a48-4605-be11-f470a5f5ff7d)
+		(uuid "2f8ff39a-6a48-4605-be11-f470a5f5ff7d")
 	)
 	(rectangle
 		(start 105.41 43.18)
@@ -27,7 +27,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 30ffb65c-d1c5-4b50-8f1d-5fea873f19b0)
+		(uuid "30ffb65c-d1c5-4b50-8f1d-5fea873f19b0")
 	)
 	(rectangle
 		(start 50.8 107.95)
@@ -39,7 +39,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 42f75934-b0bd-407b-ac8e-d952718b4c9b)
+		(uuid "42f75934-b0bd-407b-ac8e-d952718b4c9b")
 	)
 	(rectangle
 		(start 102.87 21.59)
@@ -51,7 +51,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 4f615ef2-4bad-4a1b-ac32-1c377d676486)
+		(uuid "4f615ef2-4bad-4a1b-ac32-1c377d676486")
 	)
 	(rectangle
 		(start 49.53 83.82)
@@ -63,7 +63,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 52dccfde-ff22-493f-af90-bacdb03bb806)
+		(uuid "52dccfde-ff22-493f-af90-bacdb03bb806")
 	)
 	(rectangle
 		(start 224.79 92.71)
@@ -75,7 +75,7 @@
 		(fill
 			(type none)
 		)
-		(uuid 750e7153-1cce-4a0a-bbe9-ec2231c65401)
+		(uuid "750e7153-1cce-4a0a-bbe9-ec2231c65401")
 	)
 	(rectangle
 		(start 71.12 133.35)
@@ -87,7 +87,7 @@
 		(fill
 			(type none)
 		)
-		(uuid a1dd7521-66a5-414d-9bcc-9297bdc13576)
+		(uuid "a1dd7521-66a5-414d-9bcc-9297bdc13576")
 	)
 	(rectangle
 		(start 50.8 19.05)
@@ -99,7 +99,7 @@
 		(fill
 			(type none)
 		)
-		(uuid b264ecde-3f29-42bb-91e7-3afaaa068cd8)
+		(uuid "b264ecde-3f29-42bb-91e7-3afaaa068cd8")
 	)
 	(rectangle
 		(start 43.18 40.64)
@@ -111,7 +111,7 @@
 		(fill
 			(type none)
 		)
-		(uuid de5069df-572c-48ff-87d1-f5c972513b24)
+		(uuid "de5069df-572c-48ff-87d1-f5c972513b24")
 	)
 	(rectangle
 		(start 104.14 80.01)
@@ -123,7 +123,7 @@
 		(fill
 			(type none)
 		)
-		(uuid f6204a54-916f-4b47-a441-d77a14966dc4)
+		(uuid "f6204a54-916f-4b47-a441-d77a14966dc4")
 	)
 	(text "Boot Button\n"
 		(exclude_from_sim no)
