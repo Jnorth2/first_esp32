@@ -109,6 +109,8 @@
 		)
 		(capping no)
 		(filling no)
+		(aux_axis_origin 28.25 98.75)
+		(grid_origin 28.25 98.75)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -27814,7 +27816,7 @@
 		)
 		(polygon
 			(pts
-				(xy 20 105.25) (xy 90.5 105) (xy 89.75 39.75) (xy 19.5 38.5)
+				(xy 27.5 99.5) (xy 81.5 99) (xy 81.5 41) (xy 27.5 41)
 			)
 		)
 		(filled_polygon
