@@ -13239,7 +13239,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=1N5819HW-7-F"
 			(at 74.93 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -13250,7 +13250,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=1N5819HW-7-F"
 			(at 74.93 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -13261,7 +13261,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C82544"
 			(at 74.93 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -13272,7 +13272,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 74.93 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -13283,7 +13283,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "1N5819HW-7-F"
 			(at 74.93 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -13373,7 +13373,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-07220RL"
 			(at 201.93 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -13384,7 +13384,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-07220RL"
 			(at 201.93 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -13395,7 +13395,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C107696"
 			(at 201.93 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -13406,7 +13406,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 201.93 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -13417,7 +13417,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-07220RL"
 			(at 201.93 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -13507,7 +13507,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB104"
 			(at 124.46 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -13518,7 +13518,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R9BB104"
 			(at 124.46 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -13529,7 +13529,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14663"
 			(at 124.46 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -13540,7 +13540,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 124.46 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -13551,7 +13551,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "CC0603KRX7R9BB104"
 			(at 124.46 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -13642,7 +13642,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603JR-070RL"
 			(at 96.52 24.13 90)
 			(hide yes)
 			(show_name no)
@@ -13653,7 +13653,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603JR-070RL"
 			(at 96.52 24.13 90)
 			(hide yes)
 			(show_name no)
@@ -13664,7 +13664,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C95177"
 			(at 96.52 24.13 90)
 			(hide yes)
 			(show_name no)
@@ -13675,7 +13675,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 96.52 24.13 90)
 			(hide yes)
 			(show_name no)
@@ -13686,7 +13686,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603JR-070RL"
 			(at 96.52 24.13 90)
 			(hide yes)
 			(show_name no)
@@ -13855,7 +13855,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-07100RL"
 			(at 133.35 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -13866,7 +13866,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-07100RL"
 			(at 133.35 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -13877,7 +13877,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C105588"
 			(at 133.35 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -13888,7 +13888,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 133.35 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -13899,7 +13899,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-07100RL"
 			(at 133.35 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -14147,7 +14147,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB104"
 			(at 139.7 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -14158,7 +14158,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R9BB104"
 			(at 139.7 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -14169,7 +14169,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14663"
 			(at 139.7 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -14180,7 +14180,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 139.7 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -14191,7 +14191,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "CC0603KRX7R9BB104"
 			(at 139.7 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -14283,7 +14283,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB104"
 			(at 267.97 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -14294,7 +14294,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R9BB104"
 			(at 267.97 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -14305,7 +14305,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14663"
 			(at 267.97 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -14316,7 +14316,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 267.97 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -14327,7 +14327,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "CC0603KRX7R9BB104"
 			(at 267.97 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -14632,7 +14632,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=USBLC6-2SC6"
 			(at 66.04 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -14643,7 +14643,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=USBLC6-2SC6"
 			(at 66.04 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -14654,7 +14654,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C7519"
 			(at 66.04 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -14665,7 +14665,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "STMicroelectronics"
 			(at 66.04 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -14676,7 +14676,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "USBLC6-2SC6"
 			(at 66.04 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -14855,7 +14855,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=B340A-13-F"
 			(at 210.82 157.48 90)
 			(hide yes)
 			(show_name no)
@@ -14866,7 +14866,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=B340A-13-F"
 			(at 210.82 157.48 90)
 			(hide yes)
 			(show_name no)
@@ -14877,7 +14877,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C85098"
 			(at 210.82 157.48 90)
 			(hide yes)
 			(show_name no)
@@ -14888,7 +14888,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 210.82 157.48 90)
 			(hide yes)
 			(show_name no)
@@ -14899,7 +14899,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "B340A-13-F"
 			(at 210.82 157.48 90)
 			(hide yes)
 			(show_name no)
@@ -14989,7 +14989,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=SMAJ33A"
 			(at 261.62 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -15000,7 +15000,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=SMAJ33A"
 			(at 261.62 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -15011,7 +15011,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C223988"
 			(at 261.62 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -15022,7 +15022,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Littelfuse"
 			(at 261.62 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -15033,7 +15033,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "SMAJ33A"
 			(at 261.62 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -15280,7 +15280,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/texas-instruments/LMR33630BDDA/8571550"
 			(at 106.68 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -15291,7 +15291,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=LMR33630BDDA"
 			(at 106.68 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -15302,7 +15302,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C1355643"
 			(at 106.68 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -15313,7 +15313,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Texas Instruments"
 			(at 106.68 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -15324,7 +15324,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "LMR33630BDDA"
 			(at 106.68 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -15432,7 +15432,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=TJA1051T/3%2C118"
 			(at 252.73 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -15443,7 +15443,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=TJA1051T/3%2C118"
 			(at 252.73 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -15454,7 +15454,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C38695"
 			(at 252.73 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -15465,7 +15465,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "NXP"
 			(at 252.73 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -15476,7 +15476,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "TJA1051T/3,118"
 			(at 252.73 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -15584,7 +15584,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0402FR-0710KL"
 			(at 234.95 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -15595,7 +15595,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0402FR-0710KL"
 			(at 234.95 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -15606,7 +15606,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C60490"
 			(at 234.95 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -15617,7 +15617,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 234.95 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -15628,7 +15628,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0402FR-0710KL"
 			(at 234.95 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -15719,7 +15719,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "N/A - not stocked"
 			(at 228.6 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -15730,7 +15730,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "N/A - not stocked"
 			(at 228.6 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -15741,7 +15741,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2913282"
 			(at 228.6 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -15752,7 +15752,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Amass"
 			(at 228.6 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -15763,7 +15763,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "XT30PW-F20.G.Y"
 			(at 228.6 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -15855,7 +15855,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM21BR61E106KA73L"
 			(at 247.65 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -15866,7 +15866,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM21BR61E106KA73L"
 			(at 247.65 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -15877,7 +15877,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C84416"
 			(at 247.65 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -15888,7 +15888,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 247.65 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -15899,7 +15899,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "GRM21BR61E106KA73L"
 			(at 247.65 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -16145,7 +16145,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=USB4105-GF-A"
 			(at 30.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -16156,7 +16156,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=USB4105-GF-A"
 			(at 30.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -16167,7 +16167,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C3020560"
 			(at 30.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -16178,7 +16178,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "GCT"
 			(at 30.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -16189,7 +16189,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "USB4105-GF-A"
 			(at 30.48 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -16406,7 +16406,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=SM04B-GHS-TB%28LF%29%28SN%29"
 			(at 256.54 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16417,7 +16417,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=SM04B-GHS-TB%28LF%29%28SN%29"
 			(at 256.54 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16428,7 +16428,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C189895"
 			(at 256.54 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16439,7 +16439,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "JST"
 			(at 256.54 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16450,7 +16450,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "SM04B-GHS-TB(LF)(SN)"
 			(at 256.54 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16624,7 +16624,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=SI2338DS-T1-GE3"
 			(at 196.85 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -16635,7 +16635,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=SI2338DS-T1-GE3"
 			(at 196.85 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -16646,7 +16646,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C82649"
 			(at 196.85 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -16657,7 +16657,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Vishay Siliconix"
 			(at 196.85 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -16668,7 +16668,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "SI2338DS-T1-GE3"
 			(at 196.85 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -16763,7 +16763,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-075K1L"
 			(at 50.8 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -16774,7 +16774,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-075K1L"
 			(at 50.8 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -16785,7 +16785,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C105580"
 			(at 50.8 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -16796,7 +16796,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 50.8 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -16807,7 +16807,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-075K1L"
 			(at 50.8 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -16900,7 +16900,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM21BR61E106KA73L"
 			(at 119.38 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -16911,7 +16911,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM21BR61E106KA73L"
 			(at 119.38 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -16922,7 +16922,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C84416"
 			(at 119.38 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -16933,7 +16933,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 119.38 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -16944,7 +16944,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "GRM21BR61E106KA73L"
 			(at 119.38 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -17114,7 +17114,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/744777002/9859290"
 			(at 129.54 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -17125,7 +17125,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=744777002"
 			(at 129.54 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -17136,7 +17136,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "N/A - not stocked"
 			(at 129.54 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -17147,7 +17147,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Würth Elektronik"
 			(at 129.54 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -17158,7 +17158,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "744777002"
 			(at 129.54 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -17340,7 +17340,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=APT1608SURCK"
 			(at 186.69 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -17351,7 +17351,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=APT1608SURCK"
 			(at 186.69 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -17362,7 +17362,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C5875723"
 			(at 186.69 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -17373,7 +17373,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Kingbright"
 			(at 186.69 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -17384,7 +17384,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "APT1608SURCK"
 			(at 186.69 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -17474,7 +17474,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=MMSZ5245BT1G"
 			(at 255.27 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -17485,7 +17485,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=MMSZ5245BT1G"
 			(at 255.27 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -17496,7 +17496,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C129730"
 			(at 255.27 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -17507,7 +17507,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "onsemi"
 			(at 255.27 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -17518,7 +17518,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "MMSZ5245BT1G"
 			(at 255.27 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -17613,7 +17613,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=5055670271"
 			(at 25.4 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -17624,7 +17624,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=5055670271"
 			(at 25.4 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -17635,7 +17635,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "N/A - not stocked"
 			(at 25.4 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -17646,7 +17646,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Molex"
 			(at 25.4 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -17657,7 +17657,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "5055670271"
 			(at 25.4 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -17749,7 +17749,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R7BB105"
 			(at 255.27 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -17760,7 +17760,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R7BB105"
 			(at 255.27 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -17771,7 +17771,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C106248"
 			(at 255.27 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -17782,7 +17782,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 255.27 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -17793,7 +17793,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "CC0603KRX7R7BB105"
 			(at 255.27 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -17886,7 +17886,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB104"
 			(at 172.72 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -17897,7 +17897,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R9BB104"
 			(at 172.72 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -17908,7 +17908,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14663"
 			(at 172.72 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -17919,7 +17919,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 172.72 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -17930,7 +17930,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "CC0603KRX7R9BB104"
 			(at 172.72 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -18101,7 +18101,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM188Z71C475KE21D"
 			(at 104.14 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -18112,7 +18112,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM188Z71C475KE21D"
 			(at 104.14 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -18123,7 +18123,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C389010"
 			(at 104.14 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -18134,7 +18134,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 104.14 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -18145,7 +18145,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "GRM188Z71C475KE21D"
 			(at 104.14 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -19182,7 +19182,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=5055670271"
 			(at 25.4 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -19193,7 +19193,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=5055670271"
 			(at 25.4 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -19204,7 +19204,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "N/A - not stocked"
 			(at 25.4 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -19215,7 +19215,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Molex"
 			(at 25.4 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -19226,7 +19226,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "5055670271"
 			(at 25.4 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -19316,7 +19316,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL"
 			(at 187.96 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -19327,7 +19327,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-0710KL"
 			(at 187.96 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -19338,7 +19338,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C98220"
 			(at 187.96 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -19349,7 +19349,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 187.96 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -19360,7 +19360,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-0710KL"
 			(at 187.96 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -19609,7 +19609,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=ESP32-S3-WROOM-1-N8"
 			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -19620,7 +19620,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=ESP32-S3-WROOM-1-N8"
 			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -19631,7 +19631,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2913198"
 			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -19642,7 +19642,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Espressif Systems"
 			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -19653,7 +19653,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "ESP32-S3-WROOM-1-N8"
 			(at 181.61 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -20150,7 +20150,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM32ER71E226KE15L"
 			(at 166.37 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -20161,7 +20161,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM32ER71E226KE15L"
 			(at 166.37 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -20172,7 +20172,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C21397"
 			(at 166.37 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -20183,7 +20183,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 166.37 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -20194,7 +20194,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "GRM32ER71E226KE15L"
 			(at 166.37 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -20677,7 +20677,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB104"
 			(at 130.81 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -20688,7 +20688,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R9BB104"
 			(at 130.81 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -20699,7 +20699,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14663"
 			(at 130.81 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -20710,7 +20710,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 130.81 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -20721,7 +20721,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "CC0603KRX7R9BB104"
 			(at 130.81 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -20811,7 +20811,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=DMP3098L-7"
 			(at 243.84 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -20822,7 +20822,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=DMP3098L-7"
 			(at 243.84 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -20833,7 +20833,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C150492"
 			(at 243.84 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -20844,7 +20844,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 243.84 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -20855,7 +20855,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "DMP3098L-7"
 			(at 243.84 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -20950,7 +20950,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=SMAJ6.0A"
 			(at 149.86 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -20961,7 +20961,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=SMAJ6.0A"
 			(at 149.86 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -20972,7 +20972,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C223993"
 			(at 149.86 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -20983,7 +20983,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Littelfuse"
 			(at 149.86 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -20994,7 +20994,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "SMAJ6.0A"
 			(at 149.86 173.99 90)
 			(hide yes)
 			(show_name no)
@@ -21085,7 +21085,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=B3U-1000P"
 			(at 121.92 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -21096,7 +21096,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=B3U-1000P"
 			(at 121.92 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -21107,7 +21107,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C231329"
 			(at 121.92 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -21118,7 +21118,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Omron"
 			(at 121.92 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -21129,7 +21129,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "B3U-1000P"
 			(at 121.92 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -21220,7 +21220,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "N/A - not stocked"
 			(at 220.98 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -21231,7 +21231,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "N/A - not stocked"
 			(at 220.98 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -21242,7 +21242,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2913282"
 			(at 220.98 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -21253,7 +21253,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Amass"
 			(at 220.98 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -21264,7 +21264,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "XT30PW-F20.G.Y"
 			(at 220.98 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -21356,7 +21356,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM21BR61E106KA73L"
 			(at 220.98 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -21367,7 +21367,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM21BR61E106KA73L"
 			(at 220.98 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -21378,7 +21378,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C84416"
 			(at 220.98 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -21389,7 +21389,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 220.98 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -21400,7 +21400,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "GRM21BR61E106KA73L"
 			(at 220.98 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -21493,7 +21493,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-075K1L"
 			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -21504,7 +21504,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-075K1L"
 			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -21515,7 +21515,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C105580"
 			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -21526,7 +21526,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -21537,7 +21537,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-075K1L"
 			(at 59.69 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -21761,7 +21761,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB104"
 			(at 168.91 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -21772,7 +21772,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R9BB104"
 			(at 168.91 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -21783,7 +21783,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14663"
 			(at 168.91 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -21794,7 +21794,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 168.91 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -21805,7 +21805,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "CC0603KRX7R9BB104"
 			(at 168.91 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -21895,7 +21895,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R7BB105"
 			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -21906,7 +21906,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R7BB105"
 			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -21917,7 +21917,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C106248"
 			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -21928,7 +21928,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -21939,7 +21939,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "CC0603KRX7R7BB105"
 			(at 129.54 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -22263,7 +22263,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-07100KL"
 			(at 139.7 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -22274,7 +22274,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-07100KL"
 			(at 139.7 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -22285,7 +22285,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14675"
 			(at 139.7 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -22296,7 +22296,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 139.7 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -22307,7 +22307,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-07100KL"
 			(at 139.7 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -22397,7 +22397,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-07100KL"
 			(at 120.65 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -22408,7 +22408,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-07100KL"
 			(at 120.65 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -22419,7 +22419,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14675"
 			(at 120.65 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -22430,7 +22430,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 120.65 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -22441,7 +22441,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-07100KL"
 			(at 120.65 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -22665,7 +22665,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM188Z71C475KE21D"
 			(at 85.09 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -22676,7 +22676,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM188Z71C475KE21D"
 			(at 85.09 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -22687,7 +22687,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C389010"
 			(at 85.09 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -22698,7 +22698,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 85.09 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -22709,7 +22709,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "GRM188Z71C475KE21D"
 			(at 85.09 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -23247,7 +23247,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL"
 			(at 132.08 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -23258,7 +23258,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-0710KL"
 			(at 132.08 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -23269,7 +23269,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C98220"
 			(at 132.08 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -23280,7 +23280,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 132.08 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -23291,7 +23291,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-0710KL"
 			(at 132.08 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -23460,7 +23460,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-07100RL"
 			(at 182.88 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -23471,7 +23471,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-07100RL"
 			(at 182.88 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -23482,7 +23482,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C105588"
 			(at 182.88 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -23493,7 +23493,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 182.88 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -23504,7 +23504,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-07100RL"
 			(at 182.88 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -23596,7 +23596,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-07100RL"
 			(at 135.89 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -23607,7 +23607,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-07100RL"
 			(at 135.89 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -23618,7 +23618,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C105588"
 			(at 135.89 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -23629,7 +23629,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 135.89 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -23640,7 +23640,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-07100RL"
 			(at 135.89 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -23967,7 +23967,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-0760R4L"
 			(at 251.46 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -23978,7 +23978,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-0760R4L"
 			(at 251.46 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -23989,7 +23989,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C245987"
 			(at 251.46 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -24000,7 +24000,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 251.46 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -24011,7 +24011,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-0760R4L"
 			(at 251.46 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -24495,7 +24495,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=5055670271"
 			(at 25.4 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -24506,7 +24506,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=5055670271"
 			(at 25.4 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -24517,7 +24517,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "N/A - not stocked"
 			(at 25.4 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -24528,7 +24528,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Molex"
 			(at 25.4 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -24539,7 +24539,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "5055670271"
 			(at 25.4 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -24850,7 +24850,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=APT1608SURCK"
 			(at 140.97 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -24861,7 +24861,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=APT1608SURCK"
 			(at 140.97 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -24872,7 +24872,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C5875723"
 			(at 140.97 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -24883,7 +24883,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Kingbright"
 			(at 140.97 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -24894,7 +24894,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "APT1608SURCK"
 			(at 140.97 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -24984,7 +24984,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-0724K9L"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -24995,7 +24995,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-0724K9L"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -25006,7 +25006,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C25962"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -25017,7 +25017,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -25028,7 +25028,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-0724K9L"
 			(at 139.7 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -25199,7 +25199,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB104"
 			(at 139.7 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -25210,7 +25210,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R9BB104"
 			(at 139.7 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -25221,7 +25221,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14663"
 			(at 139.7 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -25232,7 +25232,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 139.7 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -25243,7 +25243,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "CC0603KRX7R9BB104"
 			(at 139.7 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -25647,7 +25647,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-07100RL"
 			(at 135.89 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -25658,7 +25658,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-07100RL"
 			(at 135.89 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -25669,7 +25669,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C105588"
 			(at 135.89 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -25680,7 +25680,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 135.89 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -25691,7 +25691,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-07100RL"
 			(at 135.89 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -25783,7 +25783,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM21BR61E106KA73L"
 			(at 72.39 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25794,7 +25794,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM21BR61E106KA73L"
 			(at 72.39 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25805,7 +25805,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C84416"
 			(at 72.39 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25816,7 +25816,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 72.39 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25827,7 +25827,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "GRM21BR61E106KA73L"
 			(at 72.39 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25919,7 +25919,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM1885C1H472JA01D"
 			(at 245.11 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -25930,7 +25930,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM1885C1H472JA01D"
 			(at 245.11 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -25941,7 +25941,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C85980"
 			(at 245.11 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -25952,7 +25952,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 245.11 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -25963,7 +25963,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "GRM1885C1H472JA01D"
 			(at 245.11 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -26054,7 +26054,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=AP3602AKTR-G1"
 			(at 236.22 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -26065,7 +26065,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=AP3602AKTR-G1"
 			(at 236.22 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -26076,7 +26076,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C460358"
 			(at 236.22 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -26087,7 +26087,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 236.22 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -26098,7 +26098,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "AP3602AKTR-G1"
 			(at 236.22 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -26202,7 +26202,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB104"
 			(at 227.33 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -26213,7 +26213,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R9BB104"
 			(at 227.33 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -26224,7 +26224,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C14663"
 			(at 227.33 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -26235,7 +26235,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 227.33 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -26246,7 +26246,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "CC0603KRX7R9BB104"
 			(at 227.33 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -26417,7 +26417,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -26428,7 +26428,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-0710KL"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -26439,7 +26439,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C98220"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -26450,7 +26450,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -26461,7 +26461,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-0710KL"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -26553,7 +26553,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=RC0603FR-0760R4L"
 			(at 238.76 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -26564,7 +26564,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=RC0603FR-0760R4L"
 			(at 238.76 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -26575,7 +26575,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C245987"
 			(at 238.76 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -26586,7 +26586,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 238.76 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -26597,7 +26597,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "RC0603FR-0760R4L"
 			(at 238.76 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -26999,7 +26999,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "N/A - not stocked"
 			(at 144.78 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -27010,7 +27010,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "N/A - not stocked"
 			(at 144.78 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -27021,7 +27021,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C6186"
 			(at 144.78 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -27032,7 +27032,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Advanced Monolithic Systems"
 			(at 144.78 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -27043,7 +27043,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "AMS1117-3.3"
 			(at 144.78 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -27294,7 +27294,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM32ER71E226KE15L"
 			(at 157.48 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -27305,7 +27305,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM32ER71E226KE15L"
 			(at 157.48 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -27316,7 +27316,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C21397"
 			(at 157.48 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -27327,7 +27327,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 157.48 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -27338,7 +27338,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "GRM32ER71E226KE15L"
 			(at 157.48 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -27429,7 +27429,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=B3U-1000P"
 			(at 121.92 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -27440,7 +27440,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=B3U-1000P"
 			(at 121.92 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -27451,7 +27451,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C231329"
 			(at 121.92 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -27462,7 +27462,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Omron"
 			(at 121.92 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -27473,7 +27473,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "B3U-1000P"
 			(at 121.92 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -27566,7 +27566,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R7BB224"
 			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -27577,7 +27577,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R7BB224"
 			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -27588,7 +27588,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C106249"
 			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -27599,7 +27599,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yageo"
 			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -27610,7 +27610,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "CC0603KRX7R7BB224"
 			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -27836,7 +27836,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM32ER71E226KE15L"
 			(at 156.21 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -27847,7 +27847,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM32ER71E226KE15L"
 			(at 156.21 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -27858,7 +27858,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C21397"
 			(at 156.21 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -27869,7 +27869,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 156.21 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -27880,7 +27880,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "GRM32ER71E226KE15L"
 			(at 156.21 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -28109,7 +28109,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM21BR61E106KA73L"
 			(at 162.56 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -28120,7 +28120,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM21BR61E106KA73L"
 			(at 162.56 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -28131,7 +28131,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C84416"
 			(at 162.56 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -28142,7 +28142,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 162.56 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -28153,7 +28153,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "GRM21BR61E106KA73L"
 			(at 162.56 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -28247,7 +28247,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=SM04B-GHS-TB%28LF%29%28SN%29"
 			(at 223.52 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -28258,7 +28258,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=SM04B-GHS-TB%28LF%29%28SN%29"
 			(at 223.52 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -28269,7 +28269,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C189895"
 			(at 223.52 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -28280,7 +28280,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "JST"
 			(at 223.52 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -28291,7 +28291,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "SM04B-GHS-TB(LF)(SN)"
 			(at 223.52 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -28392,7 +28392,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" ""
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=5054482071"
 			(at 82.55 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -28403,7 +28403,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" ""
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=5054482071"
 			(at 82.55 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -28414,7 +28414,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "N/A - not stocked"
 			(at 82.55 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -28425,7 +28425,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Molex"
 			(at 82.55 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -28436,7 +28436,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" ""
+		(property "Manufacturer Part Number" "5054482071"
 			(at 82.55 90.17 0)
 			(hide yes)
 			(show_name no)
