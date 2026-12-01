@@ -1,0 +1,39 @@
+Comment,Designator,Footprint,LCSC Part #,Manufacturer,Manufacturer Part Number,Digi-Key Link,Mouser Link
+10u,"C1,C15",C_0805_2012Metric,C84416,Murata,GRM21BR61E106KA73L,https://www.digikey.com/en/products/result?keywords=GRM21BR61E106KA73L,https://www.mouser.com/c/?q=GRM21BR61E106KA73L
+220n,C2,C_0603_1608Metric,C106249,Yageo,CC0603KRX7R7BB224,https://www.digikey.com/en/products/result?keywords=CC0603KRX7R7BB224,https://www.mouser.com/c/?q=CC0603KRX7R7BB224
+4u7,"C3,C5",C_0603_1608Metric,C389010,Murata,GRM188Z71C475KE21D,https://www.digikey.com/en/products/result?keywords=GRM188Z71C475KE21D,https://www.mouser.com/c/?q=GRM188Z71C475KE21D
+100n,"C4,C8,C10,C11,C17,C18",C_0603_1608Metric,C14663,Yageo,CC0603KRX7R9BB104,https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB104,https://www.mouser.com/c/?q=CC0603KRX7R9BB104
+1uF,C6,C_0603_1608Metric,C106248,Yageo,CC0603KRX7R7BB105,https://www.digikey.com/en/products/result?keywords=CC0603KRX7R7BB105,https://www.mouser.com/c/?q=CC0603KRX7R7BB105
+10uF,C7,C_0805_2012Metric,C84416,Murata,GRM21BR61E106KA73L,https://www.digikey.com/en/products/result?keywords=GRM21BR61E106KA73L,https://www.mouser.com/c/?q=GRM21BR61E106KA73L
+22uF,"C9,C12,C14",C_1210_3225Metric,C21397,Murata,GRM32ER71E226KE15L,https://www.digikey.com/en/products/result?keywords=GRM32ER71E226KE15L,https://www.mouser.com/c/?q=GRM32ER71E226KE15L
+100nF,"C20,C24",C_0603_1608Metric,C14663,Yageo,CC0603KRX7R9BB104,https://www.digikey.com/en/products/result?keywords=CC0603KRX7R9BB104,https://www.mouser.com/c/?q=CC0603KRX7R9BB104
+4.7nF,C21,C_0603_1608Metric,C85980,Murata,GRM1885C1H472JA01D,https://www.digikey.com/en/products/result?keywords=GRM1885C1H472JA01D,https://www.mouser.com/c/?q=GRM1885C1H472JA01D
+1N5819HW-7-F,D1,D_0805_2012Metric,C82544,Diodes Incorporated,1N5819HW-7-F,https://www.digikey.com/en/products/result?keywords=1N5819HW-7-F,https://www.mouser.com/c/?q=1N5819HW-7-F
+SMAJ6.0A (6.0V TVS),D2,D_SMA,C223993,Littelfuse,SMAJ6.0A,https://www.digikey.com/en/products/result?keywords=SMAJ6.0A,https://www.mouser.com/c/?q=SMAJ6.0A
+LED,"D3,D6",LED_0603_1608Metric,C5875723,Kingbright,APT1608SURCK,https://www.digikey.com/en/products/result?keywords=APT1608SURCK,https://www.mouser.com/c/?q=APT1608SURCK
+MMSZ5245B (15V),D4,D_SOD-123,C129730,onsemi,MMSZ5245BT1G,https://www.digikey.com/en/products/result?keywords=MMSZ5245BT1G,https://www.mouser.com/c/?q=MMSZ5245BT1G
+SMAJ33A (33V TVS),D5,D_SMA,C223988,Littelfuse,SMAJ33A,https://www.digikey.com/en/products/result?keywords=SMAJ33A,https://www.mouser.com/c/?q=SMAJ33A
+"SS34 (40V 3A Schottky, flyback)",D7,D_SMA,C85098,Diodes Incorporated,B340A-13-F,https://www.digikey.com/en/products/result?keywords=B340A-13-F,https://www.mouser.com/c/?q=B340A-13-F
+5055670271,"J1,J2,J3",CONN_505567_02_MOL,,Molex,5055670271,https://www.digikey.com/en/products/result?keywords=5055670271,https://www.mouser.com/c/?q=5055670271
+USB_C_Receptacle_USB2.0_16P,J6,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,C3020560,GCT,USB4105-GF-A,https://www.digikey.com/en/products/result?keywords=USB4105-GF-A,https://www.mouser.com/c/?q=USB4105-GF-A
+5054482071,J7,CONN_505448_20_MOL,,Molex,5054482071,https://www.digikey.com/en/products/result?keywords=5054482071,https://www.mouser.com/c/?q=5054482071
+SM04B-GHS-TB,"J8,J10",CONN_SM04B-GHS-TB_JST,C189895,JST,SM04B-GHS-TB(LF)(SN),https://www.digikey.com/en/products/result?keywords=SM04B-GHS-TB%28LF%29%28SN%29,https://www.mouser.com/c/?q=SM04B-GHS-TB%28LF%29%28SN%29
+XT30 (right-angle),"J9,J11",AMASS_XT30PW-F_1x02_P2.50mm_Horizontal,C2913282,Amass,XT30PW-F20.G.Y,N/A - not stocked,N/A - not stocked
+2u2,L1,L_Wuerth_WE-PD-Typ-7345,,Wurth Elektronik,744777002,https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/744777002/9859290,https://www.mouser.com/c/?q=744777002
+DMP3098L-7,Q1,SOT-23,C150492,Diodes Incorporated,DMP3098L-7,https://www.digikey.com/en/products/result?keywords=DMP3098L-7,https://www.mouser.com/c/?q=DMP3098L-7
+Si2338DS,Q2,SOT-23,C82649,Vishay Siliconix,SI2338DS-T1-GE3,https://www.digikey.com/en/products/result?keywords=SI2338DS-T1-GE3,https://www.mouser.com/c/?q=SI2338DS-T1-GE3
+5k1,"R1,R2",R_0603_1608Metric,C105580,Yageo,RC0603FR-075K1L,https://www.digikey.com/en/products/result?keywords=RC0603FR-075K1L,https://www.mouser.com/c/?q=RC0603FR-075K1L
+0R,R3,R_0603_1608Metric,C95177,Yageo,RC0603JR-070RL,https://www.digikey.com/en/products/result?keywords=RC0603JR-070RL,https://www.mouser.com/c/?q=RC0603JR-070RL
+100k,"R4,R5",R_0603_1608Metric,C14675,Yageo,RC0603FR-07100KL,https://www.digikey.com/en/products/result?keywords=RC0603FR-07100KL,https://www.mouser.com/c/?q=RC0603FR-07100KL
+24.9k,R6,R_0603_1608Metric,C25962,Yageo,RC0603FR-0724K9L,https://www.digikey.com/en/products/result?keywords=RC0603FR-0724K9L,https://www.mouser.com/c/?q=RC0603FR-0724K9L
+10k,"R7,R8,R17",R_0603_1608Metric,C98220,Yageo,RC0603FR-0710KL,https://www.digikey.com/en/products/result?keywords=RC0603FR-0710KL,https://www.mouser.com/c/?q=RC0603FR-0710KL
+100,"R9,R10,R11,R15",R_0603_1608Metric,C105588,Yageo,RC0603FR-07100RL,https://www.digikey.com/en/products/result?keywords=RC0603FR-07100RL,https://www.mouser.com/c/?q=RC0603FR-07100RL
+60,"R12,R13",R_0603_1608Metric,C245987,Yageo,RC0603FR-0760R4L,https://www.digikey.com/en/products/result?keywords=RC0603FR-0760R4L,https://www.mouser.com/c/?q=RC0603FR-0760R4L
+10k,R14,R_0402_1005Metric,C60490,Yageo,RC0402FR-0710KL,https://www.digikey.com/en/products/result?keywords=RC0402FR-0710KL,https://www.mouser.com/c/?q=RC0402FR-0710KL
+220,R16,R_0603_1608Metric,C107696,Yageo,RC0603FR-07220RL,https://www.digikey.com/en/products/result?keywords=RC0603FR-07220RL,https://www.mouser.com/c/?q=RC0603FR-07220RL
+B3U-1000P,"SW1,SW2",SW_SPST_B3U-1000P,C231329,Omron,B3U-1000P,https://www.digikey.com/en/products/result?keywords=B3U-1000P,https://www.mouser.com/c/?q=B3U-1000P
+USBLC6-2SC6,U1,SOT-23-6,C7519,STMicroelectronics,USBLC6-2SC6,https://www.digikey.com/en/products/result?keywords=USBLC6-2SC6,https://www.mouser.com/c/?q=USBLC6-2SC6
+LMR33630,U2,DDA0008J_NV,C1355643,Texas Instruments,LMR33630BDDA,https://www.digikey.com/en/products/detail/texas-instruments/LMR33630BDDA/8571550,https://www.mouser.com/c/?q=LMR33630BDDA
+AMS1117-3.3,U3,SOT-223-3_TabPin2,C6186,Advanced Monolithic Systems,AMS1117-3.3,N/A - not stocked,N/A - not stocked
+ESP32-S3-WROOM-1,U4,ESP32-S3-WROOM-1,C2913198,Espressif Systems,ESP32-S3-WROOM-1-N8,https://www.digikey.com/en/products/result?keywords=ESP32-S3-WROOM-1-N8,https://www.mouser.com/c/?q=ESP32-S3-WROOM-1-N8
+TJA1051T/3,U6,SOIC-8_3.9x4.9mm_P1.27mm,C38695,NXP,"TJA1051T/3,118",https://www.digikey.com/en/products/result?keywords=TJA1051T/3%2C118,https://www.mouser.com/c/?q=TJA1051T/3%2C118

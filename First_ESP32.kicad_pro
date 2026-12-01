@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.6,
-          "height": 2.0,
-          "width": 1.2
+          "drill": 0.0,
+          "height": 4.900001,
+          "width": 2.949999
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -627,7 +627,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Fabrication_files/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -824,7 +824,7 @@
         "uuid": "cb438fcd-98ad-4b96-995d-9cc141a4f6d9"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR4,#PWR65,R14,#FLG1-5",
     "variants": []
   },
   "sheets": [
