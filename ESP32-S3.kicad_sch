@@ -25275,7 +25275,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=GRM21BR61E106KA73L"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/GMC21X5R106K50NT/22461297"
 			(at 72.39 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25286,7 +25286,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/c/?q=GRM21BR61E106KA73L"
+		(property "Distributor Link 2" ""
 			(at 72.39 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25297,7 +25297,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C84416"
+		(property "LCSC" ""
 			(at 72.39 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25308,7 +25308,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Cal-Chip Electronics"
 			(at 72.39 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -25319,7 +25319,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GRM21BR61E106KA73L"
+		(property "Manufacturer Part Number" "GMC21X5R106K50NT"
 			(at 72.39 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -27067,7 +27067,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 1" "https://www.digikey.com/en/products/result?keywords=CC0603KRX7R7BB224"
+		(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/yageo/CC0603KRX7R9BB224/5883804"
 			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -27078,7 +27078,7 @@
 				)
 			)
 		)
-		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R7BB224"
+		(property "Distributor Link 2" "https://www.mouser.com/c/?q=CC0603KRX7R9BB224"
 			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -27089,7 +27089,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C106249"
+		(property "LCSC" ""
 			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -27111,7 +27111,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CC0603KRX7R7BB224"
+		(property "Manufacturer Part Number" "CC0603KRX7R9BB224"
 			(at 82.55 177.8 0)
 			(hide yes)
 			(show_name no)

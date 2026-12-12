@@ -824,7 +824,7 @@
         "uuid": "cb438fcd-98ad-4b96-995d-9cc141a4f6d9"
       }
     ],
-    "used_designators": "#PWR4,#PWR65,R14,#FLG1-5",
+    "used_designators": "#PWR4,#PWR65,#FLG1-5,R14",
     "variants": []
   },
   "sheets": [
